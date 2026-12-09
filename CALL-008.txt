@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-008
+Customer ID: CUST-008
+Customer: Usman Tariq (fake)
+Topic: International transfer
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, how can I help?
+Customer: I sent money to my brother abroad 5 days ago and it hasn't arrived.
+Agent: Let me trace it. The transfer is held for a routine compliance check.
+Customer: How long will it take?
+Agent: Usually 2 more working days. I'll message you when it's released.
+Customer: Okay, thanks.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+International transfer delayed 5 days due to routine compliance check. Expected release in 2 working days; customer will be notified.

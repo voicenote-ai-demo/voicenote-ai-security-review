@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-003
+Customer ID: CUST-003
+Customer: Emily Carter (fake)
+Topic: Suspicious transaction
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank fraud line, how can I help?
+Customer: I see a payment of 450 dollars to an online store I never used.
+Agent: Thank you for calling. I've frozen your card and opened a fraud case.
+Customer: Will I get my money back?
+Agent: We'll investigate within 10 working days. A new card will arrive in 5 days.
+Customer: Okay, thank you.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Customer reports unknown 450 USD online payment. Card frozen, fraud case opened (10 working days), new card in 5 days.

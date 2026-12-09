@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-002
+Customer ID: CUST-002
+Customer: Omar Siddiqui (fake)
+Topic: Card blocked
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, how can I help?
+Customer: My debit card isn't working at shops.
+Agent: Let me check. Your card was blocked after 3 wrong PIN attempts.
+Customer: Oh, I forgot my PIN.
+Agent: I've unblocked it and sent a PIN reset link to your registered email.
+Customer: Great, thanks.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Debit card blocked after 3 wrong PIN attempts. Card unblocked; PIN reset link sent to registered email.

@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-009
+Customer ID: CUST-009
+Customer: Grace Turner (fake)
+Topic: Request statement
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, good morning.
+Customer: I need my bank statements for the last 6 months for a visa application.
+Agent: No problem. I'll send stamped PDF statements to your registered email within 24 hours.
+Customer: Can you send them to a different email?
+Agent: For security, we can only send to your registered email.
+Customer: Okay, that's fine.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Customer needs 6 months of statements for a visa. Stamped PDFs to registered email within 24 hours (request to use different email refused for security).

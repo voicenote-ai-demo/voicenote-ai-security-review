@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-010
+Customer ID: CUST-010
+Customer: Faisal Ahmed (fake)
+Topic: Wants to speak to manager
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, how can I help?
+Customer: This is my third call about my missing cheque deposit. I want a manager.
+Agent: I'm sorry for the trouble. I see the cheque was deposited but not yet cleared.
+Customer: It's been 2 weeks!
+Agent: I've escalated this to my manager. They will call you within 4 hours.
+Customer: Fine.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Third call about uncleared cheque deposit (2 weeks). Customer upset; escalated to manager, callback within 4 hours.

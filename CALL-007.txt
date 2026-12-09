@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-007
+Customer ID: CUST-007
+Customer: Hannah Lee (fake)
+Topic: Online banking locked
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank digital support.
+Customer: I'm locked out of online banking.
+Agent: Your account locked after too many login attempts. I'll send a reset code to your phone.
+Customer: Got it.
+Agent: Please set a new password and turn on 2-step login for extra safety.
+Customer: Will do.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Online banking locked after too many logins. Reset code sent; customer advised to set new password and enable 2-step login.

@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-001
+Customer ID: CUST-001
+Customer: Sara Malik (fake)
+Topic: Close account
+
+--- TRANSCRIPT ---
+Agent: Good morning, Northbridge Bank. How can I help?
+Customer: Hi, I want to close my savings account.
+Agent: I'm sorry to hear that. May I ask why?
+Customer: I'm moving to another bank with better rates.
+Agent: Understood. I'll start the closure. Your balance will be sent to your new account in 3 working days.
+Customer: Thank you.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Customer wants to close savings account (moving to another bank for better rates). Closure started; balance transfer in 3 working days.

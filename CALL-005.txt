@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-005
+Customer ID: CUST-005
+Customer: Lucy Bennett (fake)
+Topic: Address change
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, how can I help?
+Customer: I moved house and need to update my address.
+Agent: I can help. For security, please confirm your date of birth.
+Customer: Confirmed.
+Agent: Thank you. I've sent a secure link to upload proof of address.
+Customer: Thanks, I'll do it today.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Customer moved house. Identity verified; secure link sent to upload proof of address.

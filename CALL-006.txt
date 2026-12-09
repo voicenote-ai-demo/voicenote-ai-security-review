@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-006
+Customer ID: CUST-006
+Customer: Bilal Khan (fake)
+Topic: Complaint - fees
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, how can I help?
+Customer: I was charged a 25 dollar fee and I don't know why.
+Agent: Let me check. It's a late payment fee on your credit card.
+Customer: I paid one day late because your app was down.
+Agent: I understand. As a one-time goodwill gesture, I've refunded the fee.
+Customer: Thank you, I appreciate it.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Customer complained about 25 USD late fee (app was down). Fee refunded as one-time goodwill.

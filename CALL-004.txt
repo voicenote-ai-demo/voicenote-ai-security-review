@@ -1,0 +1,19 @@
+*** FAKE DATA - FOR PORTFOLIO PROJECT ONLY ***
+
+Company: VoiceNote AI
+Client bank: Northbridge Bank (fictional)
+Call ID: CALL-004
+Customer ID: CUST-004
+Customer: Ahmed Raza (fake)
+Topic: Loan enquiry
+
+--- TRANSCRIPT ---
+Agent: Northbridge Bank, good afternoon.
+Customer: I want to know about a car loan.
+Agent: Sure. How much would you like to borrow?
+Customer: Around 15,000 dollars for 4 years.
+Agent: I'll send you the rates and an application form by email. A loan officer will call you tomorrow.
+Customer: Perfect.
+
+--- AI SUMMARY (by VoiceNote AI) ---
+Car loan enquiry: about 15,000 USD over 4 years. Rates and form emailed; loan officer to call tomorrow.
