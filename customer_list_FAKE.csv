@@ -1,0 +1,21 @@
+customer_id,full_name,email,phone,account_number,account_type,city,last_call_id,note
+CUST-001,Sara Malik,sara.malik@example.com,+1-555-0101,FAKE-ACC-10001,Savings,London,CALL-001,FAKE DATA
+CUST-002,Omar Siddiqui,omar.siddiqui@example.com,+1-555-0102,FAKE-ACC-10002,Current,Manchester,CALL-002,FAKE DATA
+CUST-003,Emily Carter,emily.carter@example.com,+1-555-0103,FAKE-ACC-10003,Current,New York,CALL-003,FAKE DATA
+CUST-004,Ahmed Raza,ahmed.raza@example.com,+1-555-0104,FAKE-ACC-10004,Savings,Toronto,CALL-004,FAKE DATA
+CUST-005,Lucy Bennett,lucy.bennett@example.com,+1-555-0105,FAKE-ACC-10005,Current,Dublin,CALL-005,FAKE DATA
+CUST-006,Bilal Khan,bilal.khan@example.com,+1-555-0106,FAKE-ACC-10006,Credit Card,Birmingham,CALL-006,FAKE DATA
+CUST-007,Hannah Lee,hannah.lee@example.com,+1-555-0107,FAKE-ACC-10007,Current,Boston,CALL-007,FAKE DATA
+CUST-008,Usman Tariq,usman.tariq@example.com,+1-555-0108,FAKE-ACC-10008,Current,Leeds,CALL-008,FAKE DATA
+CUST-009,Grace Turner,grace.turner@example.com,+1-555-0109,FAKE-ACC-10009,Savings,Chicago,CALL-009,FAKE DATA
+CUST-010,Faisal Ahmed,faisal.ahmed@example.com,+1-555-0110,FAKE-ACC-10010,Current,Glasgow,CALL-010,FAKE DATA
+CUST-011,Zara Hussain,zara.hussain@example.com,+1-555-0111,FAKE-ACC-10011,Savings,London,-,FAKE DATA
+CUST-012,James Walker,james.walker@example.com,+1-555-0112,FAKE-ACC-10012,Current,Sydney,-,FAKE DATA
+CUST-013,Ayesha Noor,ayesha.noor@example.com,+1-555-0113,FAKE-ACC-10013,Credit Card,Dubai,-,FAKE DATA
+CUST-014,Daniel Brooks,daniel.brooks@example.com,+1-555-0114,FAKE-ACC-10014,Savings,Cork,-,FAKE DATA
+CUST-015,Hamza Iqbal,hamza.iqbal@example.com,+1-555-0115,FAKE-ACC-10015,Current,Bristol,-,FAKE DATA
+CUST-016,Olivia Scott,olivia.scott@example.com,+1-555-0116,FAKE-ACC-10016,Current,Seattle,-,FAKE DATA
+CUST-017,Maryam Ali,maryam.ali@example.com,+1-555-0117,FAKE-ACC-10017,Savings,Edinburgh,-,FAKE DATA
+CUST-018,Ryan Mitchell,ryan.mitchell@example.com,+1-555-0118,FAKE-ACC-10018,Credit Card,Austin,-,FAKE DATA
+CUST-019,Hira Shah,hira.shah@example.com,+1-555-0119,FAKE-ACC-10019,Current,Liverpool,-,FAKE DATA
+CUST-020,Noah Evans,noah.evans@example.com,+1-555-0120,FAKE-ACC-10020,Savings,Denver,-,FAKE DATA
